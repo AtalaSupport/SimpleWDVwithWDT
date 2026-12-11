@@ -16,11 +16,11 @@
 </head>
 <body>
 <form id="form1" runat="server">
-    <input type="button" id="btn_open1" value="Open 2Page300dpi.tif" onclick="_thumbs.openUrl('/images/2Page300dpi.tif', ''); return false;" />
-    <input type="button" id="btn_open2" value="Open DocCleanMultipage.tif" onclick="_thumbs.openUrl('/images/DocCleanMultipage.tif', ''); return false;" />
-    <input type="button" id="btn_open3" value="Open DocCleanMultipage.pdf" onclick="_thumbs.openUrl('/images/DCM.pdf', ''); return false;" />
-    <input type="button" id="btn_AnnoColor" value="TOGGLE ANNO COLOR" onclick="toggleAnnoColor(); return false;" />
-    <input type="button" id="btnTest" value="MOVABLE" onclick="toggleMovable(); return false;" />
+    <input type="button" id="btn_open1" value="Open 2Page300dpi.tif" onclick="_thumbs.openUrl('images/2Page300dpi.tif', ''); return false;" />
+    <input type="button" id="btn_open2" value="Open DocCleanMultipage.tif" onclick="_thumbs.openUrl('images/DocCleanMultipage.tif', ''); return false;" />
+    <input type="button" id="btn_open3" value="Open DocCleanMultipage.pdf" onclick="_thumbs.openUrl('images/DCM.pdf', ''); return false;" />
+    <input type="button" id="btn_burnAll" value="Make Annos Burnable" onclick="burnAllAnnos(true); return false;" />
+    <input type="button" id="btn_burnNone" value="Turn Off Anno Burning" onclick="burnAllAnnos(false); return false;" />
     <div style="width: 900px;">
     <div id="_toolbar1"></div>
     <div id="_containerThumbs" style="width: 180px; height: 600px;
@@ -31,8 +31,8 @@
     
     </form>
     <script type="text/javascript" language="javascript">
-    var _docUrl = '/Images/DocCleanMultipage.tif';
-    var _serverUrl = '/WebDocViewerHandler.ashx';
+    var _docUrl = 'Images/DocCleanMultipage.tif';
+    var _serverUrl = 'WebDocViewerHandler.ashx';
     
     var _viewer = new Atalasoft.Controls.WebDocumentViewer({
         parent: $('#_containerViewer'), // parent container to put the viewer in
